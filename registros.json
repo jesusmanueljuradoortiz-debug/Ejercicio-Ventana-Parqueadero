@@ -1,0 +1,21 @@
+[
+    {
+        "usuario": {
+            "nombre": "jesus",
+            "cedula": "57388",
+            "tipo_usuario": "cliente"
+        },
+        "carro": {
+            "placa": "856",
+            "marca": "toyota",
+            "color": "negro"
+        },
+        "parqueadero": {
+            "puesto": "8",
+            "fecha_entrada": "2/02/2026",
+            "hora_entrada": "7:00 am",
+            "hora_salida": "11:00 am",
+            "estado": "Finalizado"
+        }
+    }
+]
